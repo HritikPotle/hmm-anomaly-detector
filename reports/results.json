@@ -1,0 +1,81 @@
+{
+  "n_states": 3,
+  "threshold": -3.795778198555034,
+  "selection": [
+    {
+      "n_states": 1,
+      "log_likelihood": -9081.206551548119,
+      "n_params": 4,
+      "BIC": 18194.696727451388,
+      "AIC": 18170.413103096238
+    },
+    {
+      "n_states": 2,
+      "log_likelihood": -3678.428306382681,
+      "n_params": 11,
+      "BIC": 7445.6365797420285,
+      "AIC": 7378.856612765362
+    },
+    {
+      "n_states": 3,
+      "log_likelihood": 2797.4158041424266,
+      "n_params": 20,
+      "BIC": -5433.413486509096,
+      "AIC": -5554.831608284853
+    },
+    {
+      "n_states": 4,
+      "log_likelihood": 2802.6461422701564,
+      "n_params": 31,
+      "BIC": -5355.09419578789,
+      "AIC": -5543.292284540313
+    },
+    {
+      "n_states": 5,
+      "log_likelihood": 2809.099762831616,
+      "n_params": 44,
+      "BIC": -5263.079657756568,
+      "AIC": -5530.199525663232
+    },
+    {
+      "n_states": 6,
+      "log_likelihood": 2813.611056766529,
+      "n_params": 59,
+      "BIC": -5151.038654294577,
+      "AIC": -5509.222113533058
+    }
+  ],
+  "metrics": {
+    "precision": 0.678,
+    "recall": 1.0,
+    "f1": 0.808,
+    "event_recall": 1.0,
+    "false_alarm_rate": 0.0313,
+    "events": [
+      {
+        "start": 450,
+        "end": 470,
+        "detected": true,
+        "delay": 2
+      },
+      {
+        "start": 1140,
+        "end": 1210,
+        "detected": true,
+        "delay": 14
+      },
+      {
+        "start": 1800,
+        "end": 1850,
+        "detected": true,
+        "delay": 6
+      },
+      {
+        "start": 2460,
+        "end": 2505,
+        "detected": true,
+        "delay": 2
+      }
+    ]
+  }
+}
